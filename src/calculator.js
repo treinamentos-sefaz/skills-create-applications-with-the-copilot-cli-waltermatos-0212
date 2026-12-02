@@ -13,24 +13,24 @@
  */
 
 const operations = {
-  // Adição: a + b
-  add: (a, b) => a + b,
-  // Subtração: a - b
-  subtract: (a, b) => a - b,
-  // Multiplicação: a * b
-  multiply: (a, b) => a * b,
-  // Divisão: a / b (erro se b for zero)
-  divide: (a, b) => {
+  // Adição (addition): a + b
+  addition: (a, b) => a + b,
+  // Subtração (subtraction): a - b
+  subtraction: (a, b) => a - b,
+  // Multiplicação (multiplication): a * b
+  multiplication: (a, b) => a * b,
+  // Divisão (division): a / b (erro se b for zero)
+  division: (a, b) => {
     if (b === 0) throw new Error('Divisão por zero não é permitida.');
     return a / b;
   },
 };
 
 const aliases = {
-  add: 'add', '+': 'add',
-  sub: 'subtract', subtract: 'subtract', '-': 'subtract',
-  mul: 'multiply', multiply: 'multiply', x: 'multiply', '*': 'multiply',
-  div: 'divide', divide: 'divide', '/': 'divide',
+  add: 'addition', addition: 'addition', '+': 'addition',
+  sub: 'subtraction', subtract: 'subtraction', subtraction: 'subtraction', '-': 'subtraction',
+  mul: 'multiplication', multiply: 'multiplication', multiplication: 'multiplication', x: 'multiplication', '*': 'multiplication',
+  div: 'division', divide: 'division', division: 'division', '/': 'division',
 };
 
 function calculate(op, a, b) {
